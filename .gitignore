@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+web/node_modules/
+web/.next/
+server/dist/
+server/data/tickets.json
+server/data/events.json
+.env
+server/.env
+web/.env*
+*.log
